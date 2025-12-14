@@ -8,3 +8,8 @@ models/*.pt
 models/*.bin
 datasets/
 .pyc
+x*.pt
+*.bin
+*.ckpt
+models/
+emotion_detection_model/
