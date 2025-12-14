@@ -1,0 +1,234 @@
+[
+  {
+    "emotion": "sadness",
+    "distortion": "Personalization",
+    "topic": "grief",
+    "suggestions": [
+      {
+        "text": "When you're grieving a loss, it's easy to feel like it's your fault or that you should have done more. Remember that not everything is in your control. Give yourself permission to feel your emotions without taking on blame.",
+        "prompt_template": "Acknowledge the user's grief and the feeling of personal blame. Encourage them to release that blame and simply feel their emotions. End with a supportive message about self-compassion."
+      },
+      {
+        "text": "Losing someone or something you love is incredibly difficult. You are not responsible for all the circumstances. Try listing three things that were completely outside of your control in this situation. It can help create some distance from the 'it's all my fault' feeling.",
+        "prompt_template": "Validate the user's difficulty with a loss and gently counter the feeling of responsibility. Suggest a practical exercise of listing external factors to help them see a broader picture."
+      }
+    ]
+  },
+  {
+    "emotion": "sadness",
+    "distortion": "Magnification or Minimization",
+    "topic": "grief",
+    "suggestions": [
+      {
+        "text": "It can feel like your whole world is defined by this loss. It's important to honor your sadness, but also to remember that your life has many other parts. Try writing down a few small moments of happiness or calm that have occurred recently, no matter how small.",
+        "prompt_template": "Validate the overwhelming feeling of loss. Suggest balancing this feeling by focusing on other aspects of life or small moments of positivity. Frame this as a way to honor the sadness without being consumed by it."
+      }
+    ]
+  },
+  {
+    "emotion": "sadness",
+    "distortion": "All-or-Nothing Thinking",
+    "topic": "setback",
+    "suggestions": [
+      {
+        "text": "It’s easy to feel like one mistake ruins everything, but life isn't black and white. Remind yourself that a single setback doesn’t mean you’re a total failure. Everyone has moments where things don't go as planned.",
+        "prompt_template": "Address the feeling of total failure from a setback. Use an analogy to counter black-and-white thinking. Encourage the user to see setbacks as temporary and not as a reflection of their total worth."
+      },
+      {
+        "text": "Feeling like it's 'all or nothing' is a very common thought pattern. Instead of seeing it as a complete failure, try to find a small step you can take to move forward. Progress isn't always a straight line.",
+        "prompt_template": "Acknowledge the user's black-and-white thinking. Reframe the situation by suggesting they focus on a small, achievable step. Emphasize that progress is not always linear."
+      }
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Catastrophizing",
+    "topic": "fear of future",
+    "suggestions": [
+      {
+        "text": "When your mind jumps to the worst-case scenario, it can be terrifying. A great way to ground yourself is to try the 4-7-8 breathing technique: inhale for 4 seconds, hold for 7, and exhale for 8. This helps calm your nervous system.",
+        "prompt_template": "Acknowledge the terror of catastrophizing. Introduce a specific, actionable breathing exercise (4-7-8) as a way to calm the body and mind. Frame it as a tool for managing fear."
+      },
+      {
+        "text": "It’s easy to get lost in 'what if' thoughts. Instead of predicting a disaster, try asking yourself: 'What is the most *likely* outcome?' This helps you look at the situation more realistically and reduce your anxiety.",
+        "prompt_template": "Validate the overwhelming nature of 'what if' thoughts. Suggest a cognitive restructuring technique by asking for the 'most likely' outcome. Explain how this helps reduce anxiety by shifting focus to reality."
+      }
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Mind Reading",
+    "topic": "social anxiety",
+    "suggestions": [
+      {
+        "text": "When you're anxious, it's common to assume you know what others are thinking about you. But you can't actually read minds. Instead of making assumptions, focus on what you can control: your own actions and thoughts.",
+        "prompt_template": "Gently challenge the user's assumption of 'mind reading.' Point out that this is a cognitive distortion. Suggest focusing on their own actions and thoughts rather than trying to guess what others think."
+      }
+    ]
+  },
+  {
+    "emotion": "anger",
+    "distortion": "All-or-Nothing Thinking",
+    "topic": "conflict",
+    "suggestions": [
+      {
+        "text": "When you're angry, it's easy to see the situation as 'all bad.' But most situations are more complex. Before reacting, take a moment to pause and find a middle ground. Can you think of at least one small thing that wasn't 'all bad'?",
+        "prompt_template": "Validate the user's anger and address the black-and-white thinking. Suggest pausing before reacting and finding a middle ground in the situation. End with a compassionate message about complexity."
+      }
+    ]
+  },
+  {
+    "emotion": "joy",
+    "distortion": "No Distortion",
+    "topic": "celebration",
+    "suggestions": [
+      {
+        "text": "It's wonderful that you're feeling joyful! Take a moment to fully savor this feeling. You can do this by closing your eyes and noticing where you feel the joy in your body, or by sharing the good news with a friend.",
+        "prompt_template": "Enthusiastically validate the user's joy. Suggest a 'savoring' exercise to help them feel it fully and anchor it in their memory. Encourage sharing the joy with others."
+      }
+    ]
+  },
+  {
+    "emotion": "guilt",
+    "distortion": "Labeling",
+    "topic": "mistake",
+    "suggestions": [
+      {
+        "text": "Feeling guilty is tough, but try to separate your actions from who you are. Instead of labeling yourself as a 'bad person' or a 'failure,' focus on the specific mistake you made. Ask yourself: 'What can I learn from this and do differently next time?'",
+        "prompt_template": "Acknowledge the difficulty of guilt. Distinguish between a 'bad action' and a 'bad person.' Suggest focusing on the specific mistake and what can be learned from it, rather than resorting to personal labels."
+      }
+    ]
+  },
+  {
+    "emotion": "loneliness",
+    "distortion": "Personalization",
+    "topic": "isolation",
+    "suggestions": [
+      {
+        "text": "Feeling lonely is painful, but it doesn’t mean you are unlikable or that people dislike you. Loneliness is a feeling that often comes from a need for connection. Try reaching out to one trusted person with a simple message, even if you feel like a bother.",
+        "prompt_template": "Acknowledge the pain of loneliness. Gently challenge the user's personalization of the feeling. Suggest a small, actionable step to seek connection, like sending a simple message to a trusted friend."
+      }
+    ]
+  },
+  {
+    "emotion": "loneliness",
+    "distortion": "Fortune-telling",
+    "topic": "isolation",
+    "suggestions": [
+      {
+        "text": "When you feel lonely, it’s easy to predict that you'll always be alone. But the future is unwritten. Instead of predicting, try to plan a simple activity that you enjoy, even if you do it alone. This can help you feel more in control and less focused on future predictions.",
+        "prompt_template": "Validate the pain of loneliness and gently challenge the user's prediction about the future. Suggest a small, personal activity to help them feel more in control and less focused on negative predictions."
+      }
+    ]
+  },
+  {
+    "emotion": "frustration",
+    "distortion": "Should Statements",
+    "topic": "work stress",
+    "suggestions": [
+      {
+        "text": "Feelings of frustration often come from 'should' statements—things like 'I should be more productive' or 'this shouldn't be so hard.' Try replacing 'should' with 'I wish' or 'I prefer.' This can reduce the pressure you're putting on yourself.",
+        "prompt_template": "Address the user's frustration by highlighting 'should' statements. Provide a specific strategy to reframe these thoughts into preferences, explaining how it can reduce internal pressure and frustration."
+      }
+    ]
+  },
+  {
+    "emotion": "frustration",
+    "distortion": "Emotional Reasoning",
+    "topic": "work stress",
+    "suggestions": [
+      {
+        "text": "Just because you feel frustrated doesn't mean your situation is impossible. Emotions are valid, but they don't always reflect reality. Take a moment to write down the facts of the situation, separate from how you feel about them.",
+        "prompt_template": "Acknowledge the user's frustration. Explain the difference between feelings and facts. Suggest a practical exercise of writing down the facts to get a clearer picture of the situation."
+      }
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Overgeneralization",
+    "topic": "academic pressure",
+    "suggestions": [
+      {
+        "text": "Feeling anxious about a class can make you feel like you'll 'never' succeed. One bad grade doesn't mean you're a failure. Try to focus on this one class and this one test, rather than generalizing it to your entire academic future. What's one small study task you can do right now?",
+        "prompt_template": "Validate the user's anxiety about academic pressure. Gently challenge their overgeneralization. Suggest focusing on a single, small, actionable step related to the immediate problem, rather than the entire future."
+      }
+    ]
+  },
+  {
+    "emotion": "disappointment",
+    "distortion": "Mind Reading",
+    "topic": "friendship issues",
+    "suggestions": [
+      {
+        "text": "It's disappointing when a friend doesn't act the way you expect, but remember you can't know their intentions unless you ask. Instead of assuming they meant to disappoint you, try asking them about what happened. This can clear up misunderstandings and reduce disappointment.",
+        "prompt_template": "Acknowledge the user's disappointment in a friendship. Address the 'mind reading' distortion by pointing out that assumptions can be wrong. Suggest a direct and healthy communication strategy to resolve the issue."
+      }
+    ]
+  },
+  {
+    "emotion": "sadness",
+    "distortion": "Emotional Reasoning",
+    "topic": "relationship problems",
+    "suggestions": [
+      {
+        "text": "It's normal to feel heartbroken, but remember that your sadness doesn't mean your relationship was a failure. The love you shared was real, and it’s okay to feel sad about its end without labeling the whole experience as 'bad.'",
+        "prompt_template": "Validate the user's heartbreak. Explain that sadness is a valid emotion but does not mean the entire relationship was bad. Encourage them to honor the good parts of the relationship while feeling the sadness of the end."
+      }
+    ]
+  },
+  {
+    "emotion": "stressed",
+    "distortion": "Magnification or Minimization",
+    "topic": "work stress",
+    "suggestions": [
+      {
+        "text": "When you're stressed at work, it's easy to blow a small problem out of proportion. Try to gain perspective by asking yourself, 'Will this matter in a week? A month? A year?' This can help you focus on what's truly important and what you can let go of.",
+        "prompt_template": "Acknowledge the user's work stress and the tendency to magnify problems. Provide a simple, perspective-shifting question to help them calm down and focus on what truly matters in the long term."
+      }
+    ]
+  },
+  {
+    "emotion": "shame",
+    "distortion": "Labeling",
+    "topic": "personal mistakes",
+    "suggestions": [
+      {
+        "text": "Shame is a painful emotion, especially when you feel like you deserve a negative label like 'bad' or 'unworthy.' Instead of calling yourself names, try to be specific about what happened. Forgive the person, not the action. Remind yourself that you're a complex person, not defined by a single mistake.",
+        "prompt_template": "Validate the user's shame. Gently challenge the use of labels and encourage self-forgiveness. Suggest focusing on the specific action rather than a personal label. Use an empathetic and compassionate tone."
+      }
+    ]
+  },
+  {
+    "emotion": "fear",
+    "distortion": "Catastrophizing",
+    "topic": "future uncertainty",
+    "suggestions": [
+      {
+        "text": "When you're afraid of the future, your mind might jump to the worst possible outcome. Instead of focusing on that, try to ground yourself in the present moment. Focus on something you can see, hear, or touch right now. This can help you feel safer and more in control.",
+        "prompt_template": "Acknowledge the user's fear of the future. Suggest a grounding exercise to bring their focus back to the present moment. Explain how this helps them feel safer and more in control."
+      }
+    ]
+  },
+  {
+  "emotion": "disappointment",
+  "distortion": "Labeling",
+  "topic": "work/career",
+  "suggestions": [
+    {
+      "text": "When you don't get the outcome you wanted, it's easy to label yourself a 'failure,' but a single decision doesn't define your overall competence. Try separating the result from your self-worth. You are still the person who worked hard on that project.",
+      "prompt_template": "Validate the user's disappointment and gently challenge the 'not good enough' labeling. Encourage them to separate their value from the outcome of the promotion decision, and remind them of their efforts."
+    }
+  ]
+},
+{
+  "emotion": "disappointment",
+  "distortion": "Personalization",
+  "topic": "work/career",
+  "suggestions": [
+    {
+      "text": "It hurts when hard work isn't immediately rewarded. Remember, promotion decisions often involve factors completely outside your control, like budget, team needs, or politics. Don't take the entire outcome as a personal failing.",
+      "prompt_template": "Acknowledge the pain of the situation. Suggest that the outcome might be due to external factors unrelated to the user's worth. Encourage them to seek clarity through conversation, rather than internalizing the rejection."
+    }
+  ]
+}
+]

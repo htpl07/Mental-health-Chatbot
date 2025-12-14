@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+transformers>=4.30
+torch>=1.12
+sentencepiece
+sqlalchemy
+psycopg2-binary
+passlib[bcrypt]
+pydantic
+python-multipart
+python-dotenv

@@ -1,0 +1,244 @@
+[
+  {
+    "emotion": "sadness",
+    "distortion": "Personalization",
+    "suggestions": [
+      "It’s natural to feel responsible, but remember that not everything is in your control.",
+      "List 3 ways the situation was influenced by factors outside of you."
+    ]
+  },
+  {
+    "emotion": "sadness",
+    "distortion": "Magnification or Minimization",
+    "suggestions": [
+      "Remind yourself: one painful event doesn’t define your entire life.",
+      "Balance your view by writing down one small positive thing that happened today."
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Catastrophizing",
+    "suggestions": [
+      "When your mind jumps to the worst-case scenario, write down at least 2 more realistic outcomes.",
+      "Ground yourself with 4-7-8 breathing: inhale 4s, hold 7s, exhale 8s."
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Mind Reading",
+    "suggestions": [
+      "Notice when you assume others are judging you — instead, ask for feedback or remind yourself you can’t know their thoughts.",
+      "Replace assumptions with evidence: ‘What proof do I actually have?’"
+    ]
+  },
+  {
+    "emotion": "nervousness",
+    "distortion": "Fortune-telling",
+    "suggestions": [
+      "Instead of predicting failure, prepare small action steps you can control.",
+      "Tell yourself: ‘I don’t know the outcome yet, but I can handle challenges as they come.’"
+    ]
+  },
+  {
+    "emotion": "anger",
+    "distortion": "All-or-Nothing Thinking",
+    "suggestions": [
+      "Pause before reacting — count to 10 or take a short walk.",
+      "Remind yourself that one mistake doesn’t mean ‘everything is ruined.’"
+    ]
+  },
+  {
+    "emotion": "anger",
+    "distortion": "Should Statements",
+    "suggestions": [
+      "Notice when your thoughts start with ‘should’ and reframe them into preference (‘I’d like it if…’).",
+      "Replace rigid expectations with flexible ones to reduce frustration."
+    ]
+  },
+  {
+    "emotion": "fear",
+    "distortion": "Overgeneralization",
+    "suggestions": [
+      "One negative event doesn’t predict the future. Write down one time when things turned out differently.",
+      "Challenge the thought: ‘Just because this happened once doesn’t mean it will always happen.’"
+    ]
+  },
+  {
+    "emotion": "guilt",
+    "distortion": "Labeling",
+    "suggestions": [
+      "Notice if you’re calling yourself names (‘I’m a failure’) and replace it with a factual description (‘I made a mistake this time’).",
+      "Everyone makes mistakes — try asking, ‘What can I learn from this?’"
+    ]
+  },
+  {
+    "emotion": "shame",
+    "distortion": "Emotional Reasoning",
+    "suggestions": [
+      "Feeling bad doesn’t mean you are bad — separate emotions from facts.",
+      "Write down one positive quality you know others appreciate in you."
+    ]
+  },
+  {
+    "emotion": "joy",
+    "distortion": "No Distortion",
+    "suggestions": [
+      "Take a moment to savor this feeling — describe it in detail or share it with a friend.",
+      "Anchor the joy by writing it in a gratitude journal."
+    ]
+  },
+  {
+    "emotion": "relief",
+    "distortion": "No Distortion",
+    "suggestions": [
+      "Notice how your body feels lighter — hold on to that calmness with slow breathing.",
+      "Reflect on what helped you reach this relief so you can use it again."
+    ]
+  },
+
+  
+  {
+    "emotion": "sadness",
+    "distortion": "Personalization",
+    "suggestions": [
+      "Remember that one event does not define your worth as a person.",
+      "Write down things you did well this week, no matter how small."
+    ]
+  },
+  {
+    "emotion": "sadness",
+    "distortion": "Magnification or Minimization",
+    "suggestions": [
+      "Try to balance your thinking by noting at least one positive alongside each negative thought.",
+      "Ask yourself: will this still feel this overwhelming in a week or month?"
+    ]
+  },
+  {
+    "emotion": "sadness",
+    "distortion": "All-or-Nothing Thinking",
+    "suggestions": [
+      "Remind yourself that setbacks are part of growth, not proof of failure.",
+      "List examples where things turned out better than you first thought."
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Catastrophizing",
+    "suggestions": [
+      "When your mind jumps to the worst outcome, write down three more realistic possibilities.",
+      "Tell yourself: 'I can handle the next 10 minutes' — breaking it down reduces overwhelm."
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Fortune-telling",
+    "suggestions": [
+      "Pause and ask: 'What actual evidence do I have that this bad outcome will happen?'",
+      "Practice grounding: focus on five things you can see, four you can touch, three you can hear."
+    ]
+  },
+  {
+    "emotion": "anxiety",
+    "distortion": "Should Statements",
+    "suggestions": [
+      "Replace 'I should' with 'I’d prefer' or 'I’d like to' — it feels less pressured.",
+      "Notice when you use 'should' and ask if it reflects your real needs or others’ expectations."
+    ]
+  },
+  {
+    "emotion": "anger",
+    "distortion": "Labeling",
+    "suggestions": [
+      "Instead of labeling yourself or others, describe the situation and your feelings directly.",
+      "Take a short break before responding — give your body time to cool down."
+    ]
+  },
+  {
+    "emotion": "anger",
+    "distortion": "Emotional Reasoning",
+    "suggestions": [
+      "Feeling angry doesn’t always mean someone wronged you — check the facts first.",
+      "Channel your anger into physical activity like walking, stretching, or deep breathing."
+    ]
+  },
+  {
+    "emotion": "anger",
+    "distortion": "Overgeneralization",
+    "suggestions": [
+      "Notice if you’re using words like 'always' or 'never' — try replacing them with specifics.",
+      "Recall times when the person or situation turned out better than expected."
+    ]
+  },
+  {
+    "emotion": "fear",
+    "distortion": "Catastrophizing",
+    "suggestions": [
+      "Try a calming technique: inhale for 4, hold for 4, exhale for 6.",
+      "List small steps you can take to prepare, instead of focusing on the worst case."
+    ]
+  },
+  {
+    "emotion": "fear",
+    "distortion": "Mind Reading",
+    "suggestions": [
+      "Check if you’re assuming others’ thoughts — instead, consider asking directly.",
+      "Remind yourself: people often think less about us than we imagine."
+    ]
+  },
+  {
+    "emotion": "fear",
+    "distortion": "No Distortion",
+    "suggestions": [
+      "Acknowledge your fear and thank yourself for being aware of it.",
+      "Visualize a safe place where you feel calm and grounded."
+    ]
+  },
+  {
+    "emotion": "loneliness",
+    "distortion": "Personalization",
+    "suggestions": [
+      "Feeling lonely does not mean people dislike you — it means connection is missing right now.",
+      "Consider reaching out to one trusted person, even with a simple message."
+    ]
+  },
+  {
+    "emotion": "loneliness",
+    "distortion": "Should Statements",
+    "suggestions": [
+      "Instead of 'I should have more friends,' try 'I’d like to feel more connected.'",
+      "Remind yourself that relationships take time to grow."
+    ]
+  },
+  {
+    "emotion": "stress",
+    "distortion": "Overgeneralization",
+    "suggestions": [
+      "Break large tasks into smaller, doable steps — focus on one at a time.",
+      "Remind yourself of times you managed stress successfully in the past."
+    ]
+  },
+  {
+    "emotion": "stress",
+    "distortion": "Magnification or Minimization",
+    "suggestions": [
+      "Ask yourself: 'Will this matter in six months?' to gain perspective.",
+      "Balance your view by noting something that is still going right."
+    ]
+  },
+  {
+    "emotion": "joy",
+    "distortion": "No Distortion",
+    "suggestions": [
+      "Pause and fully savor this moment — notice what you see, hear, and feel.",
+      "Share your joy with someone — it often grows when expressed."
+    ]
+  },
+  {
+    "emotion": "joy",
+    "distortion": "None",
+    "suggestions": [
+      "Write down what contributed to this feeling so you can return to it later.",
+      "Celebrate your progress, no matter how small it may seem."
+    ]
+  }
+]
