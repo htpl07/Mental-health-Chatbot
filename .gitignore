@@ -13,3 +13,4 @@ x*.pt
 *.ckpt
 models/
 emotion_detection_model/
+models/
